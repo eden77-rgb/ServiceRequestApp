@@ -31,7 +31,11 @@
         "frameworks": {
           "net10.0": {
             "targetAlias": "net10.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\Users\\edenv\\Documents\\Modern_appli_dev_C#\\ServiceRequestApp\\src\\ServiceRequestApp.Domain\\ServiceRequestApp.Domain.csproj": {
+                "projectPath": "C:\\Users\\edenv\\Documents\\Modern_appli_dev_C#\\ServiceRequestApp\\src\\ServiceRequestApp.Domain\\ServiceRequestApp.Domain.csproj"
+              }
+            }
           }
         },
         "warningProperties": {

@@ -159,3 +159,6 @@ C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceReques
 C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Api\obj\Debug\net10.0\ServiceRequestApp.Api.pdb
 C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Api\obj\Debug\net10.0\ServiceRequestApp.Api.genruntimeconfig.cache
 C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Api\obj\Debug\net10.0\ref\ServiceRequestApp.Api.dll
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Api\obj\Debug\net10.0\ServiceRequestApp.Api.sourcelink.json
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Api\bin\Debug\net10.0\ServiceRequestApp.Service.dll
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Api\bin\Debug\net10.0\ServiceRequestApp.Service.pdb

@@ -908,6 +908,9 @@
         }
       },
       "ServiceRequestApp.Application/1.0.0": {
+        "dependencies": {
+          "ServiceRequestApp.Domain": "1.0.0"
+        },
         "runtime": {
           "ServiceRequestApp.Application.dll": {
             "assemblyVersion": "1.0.0.0",

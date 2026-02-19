@@ -17,3 +17,4 @@ C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceReques
 C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Infrastructure\obj\Debug\net10.0\ServiceRequestApp.Infrastructure.pdb
 C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Infrastructure\obj\Debug\net10.0\ServiceRequestApp.Infrastructure.genruntimeconfig.cache
 C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Infrastructure\obj\Debug\net10.0\ref\ServiceRequestApp.Infrastructure.dll
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Infrastructure\obj\Debug\net10.0\ServiceRequestApp.Infrastructure.sourcelink.json

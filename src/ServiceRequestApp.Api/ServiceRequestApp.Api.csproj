@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ServiceRequestApp.Infrastructure\ServiceRequestApp.Infrastructure.csproj" />
+    <ProjectReference Include="..\ServiceRequestApp.Service\ServiceRequestApp.Service.csproj" />
   </ItemGroup>
 
 </Project>
