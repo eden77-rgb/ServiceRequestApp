@@ -1,0 +1,11 @@
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\bin\Debug\net10.0\ServiceRequestApp.Service.deps.json
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\bin\Debug\net10.0\ServiceRequestApp.Service.dll
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\bin\Debug\net10.0\ServiceRequestApp.Service.pdb
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ServiceRequestApp.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ServiceRequestApp.Service.AssemblyInfoInputs.cache
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ServiceRequestApp.Service.AssemblyInfo.cs
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ServiceRequestApp.Service.csproj.CoreCompileInputs.cache
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ServiceRequestApp.Service.dll
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\refint\ServiceRequestApp.Service.dll
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ServiceRequestApp.Service.pdb
+C:\Users\edenv\Documents\Modern_appli_dev_C#\ServiceRequestApp\src\ServiceRequestApp.Service\obj\Debug\net10.0\ref\ServiceRequestApp.Service.dll
